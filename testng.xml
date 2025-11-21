@@ -1,0 +1,9 @@
+<!-- src/test/resources/testng.xml -->
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo Full Suite">
+    <test name="All Tasks">
+        <classes>
+            <class name="tests.SauceDemoFullFlowTest"/>
+        </classes>
+    </test>
+</suite>
